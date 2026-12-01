@@ -22,6 +22,7 @@ PAGES = {
     "quem-somos-danilo.html": "/quem-somos/daniloreis/",
     "quem-somos-priscilla.html": "/quem-somos/priscillacorrea/",
     "privacidade.html": "/privacidade/",
+    "privacidade-apps.html": "/privacidade/apps/",
 }
 
 # Páginas antigas, agora seções da home: ficam como redirecionamento (noindex), para nenhum link quebrar.
